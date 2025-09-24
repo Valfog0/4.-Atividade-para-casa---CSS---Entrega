@@ -1,0 +1,30 @@
+.container {
+  background-color: green;
+}
+
+.cabecalho {
+  background-color: #e6e6fa;
+  text-align: center;
+}
+
+.titulo-principal {
+  color: #8b0000;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.subtitulo-cabecalho {
+  color: #008080;
+}
+
+.conteudo {
+  background-color: #f0f8ff;
+}
+
+.container {
+  color: #333333;
+}
+
+.conteudo {
+  color: #000080;
+}
